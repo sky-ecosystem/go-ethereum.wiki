@@ -15,6 +15,7 @@ At the time of writing, we have a branch called `statediff-develop` which is bas
 9. Tag the release `v1.10.x-vdb-go-ethereum`
 
 ### Deploying the new version of the node
-Build the image, tag it, and push to dockerhub [detail steps here]
-1. From your tagged release locally, build an image and tag it for dockerhub `docker build . -t makerdao/vdb-go-ethereum:v1.10.x`
+We'll need to build the image, tag it, and push to dockerhub so its available in AWS.
+
+1. From your local tagged release branch, build an image and tag it for dockerhub `docker build . -t makerdao/vdb-go-ethereum:v1.10.x`
 2. Push the new image to docker `docker push makerdao/vdb-go-ethereum:v.10.x`
