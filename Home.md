@@ -10,9 +10,8 @@ At the time of writing, we have a branch called `statediff-develop` which is bas
 4. `git merge v1.10.x`
 5. Resolve any conflicts that may have occurred
 6. Run the tests in the repo `make test`
-7. Run the node and make sure extract diffs can connect to it
-8. Open a PR from `upgrade/v1.10.x` to `statediff-develop` and merge
-9. Tag the release `v1.10.x-vdb-go-ethereum`
+7. Open a PR from `upgrade/v1.10.x` to `statediff-develop` and merge
+8. Tag the release `v1.10.x-vdb-go-ethereum`
 
 ### Deploying the new version of the node
 We'll need to build the image, tag it, and push to dockerhub so its available in AWS.
